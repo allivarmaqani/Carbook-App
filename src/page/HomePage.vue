@@ -20,6 +20,3 @@ import BlogSection from "../components/homePage/BlogSection.vue"
 import StatisticsSection from "../components/composables/StatisticsSection.vue"
 </script>
 
-<style>
-
-</style>
